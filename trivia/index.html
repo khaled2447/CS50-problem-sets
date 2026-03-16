@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            // TODO: Add code to check answers to questions
+            window.onload = function() {
+                for (let i = 1; i < 5; i++) {
+                    let button = document.getElementById(`b${i}`);
+                    button.addEventListener("click", function() {
+                        if (i != 4)
+                        {
+                            let textElement = document.getElementById("feedback");
+                            textElement.innerHTML = "inorrect";
+                            button.style.backgroundColor = "red"
+                        }
+                        else
+                        {
+                            let textElement = document.getElementById("feedback");
+                            textElement.innerHTML = "Correct!";
+                            button.style.backgroundColor = "green"
+                        }
+                    })
+                }
+                let input = document.getElementById("userinput");
+                let button = document.getElementById("free");
+                let feedback = document.getElementById("feedback1");
+
+                button.addEventListener("click", function() {
+                    let answer = input.value;
+                    if (answer == "c" || answer == "C") {
+                        feedback.innerHTML = "Correct!";
+                    } else {
+                        feedback.innerHTML = "Incorrect!";
+                    }
+                });
+            };
+        </script>
+    </head>
+
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+            <div class="section">
+                <h2>Part 1: Multiple Choice </h2>
+                <hr>
+                <!-- TODO: Add multiple choice question here -->
+                <h3>
+                    How many muscial notes are there in western music?
+                </h3>
+                <button id="b1">seven.</button><button id="b2">fourteen.</button>
+                <button id="b3">five.</button><button id="b4">twelve.</button>
+                <p id = "feedback"></p>
+            </div>
+
+            <div class="section">
+                <h2>Part 2: Free Response</h2>
+                <hr>
+                <!-- TODO: Add free response question here -->
+                <h3>
+                    What programming language was used to make Windows, MacOS, and Linux
+                </h3>
+                <input type="text" id = "userinput">
+                <button id="free">Check</button>
+                <p id = "feedback1"></p>
+            </div>
+        </div>
+    </body>
+
+</html>

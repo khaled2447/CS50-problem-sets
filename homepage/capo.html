@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>Three very cool things</title>
+        <script>
+            window.onload = function() {
+                for (let i = 1; i < 5; i++) {
+                    let button = document.getElementById(`b${i}`);
+                    button.addEventListener("click", function() {
+                        if (i != 4)
+                        {
+                            let textElement = document.getElementById("feedback");
+                            textElement.innerHTML = "inorrect";
+                            button.style.backgroundColor = "red"
+                        }
+                        else
+                        {
+                            let textElement = document.getElementById("feedback");
+                            textElement.innerHTML = "Correct!";
+                            button.style.backgroundColor = "green"
+                        }
+                    })
+                }
+                let input = document.getElementById("userinput");
+                let button = document.getElementById("free");
+                let feedback = document.getElementById("feedback1");
+
+                button.addEventListener("click", function() {
+                    let answer = input.value;
+                    if (answer == "c" || answer == "C") {
+                        feedback.innerHTML = "Correct!";
+                    } else {
+                        feedback.innerHTML = "Incorrect!";
+                    }
+                });
+            };
+        </script>
+    </head>
+    <body>
+        <a href="https://scaling-cod-97777v766q66295jq-8080.app.github.dev/index.html" class="main">Index</a>
+        <div class="container">
+            <div class="section">
+                <h2>Guitar capo neat trick</h2>
+                <p>If you put a capo on your guitar and now a string or two are out of tune, you can do the following</p>
+                <br>
+                <p>If it is flat you can push on the string down behind the nut. This serves to tension it without using the tuners</p>
+                <img class="nut" alt="demonstration" src="https://scaling-cod-97777v766q66295jq-8080.app.github.dev/20240405_204130.jpg">
+                <p>If sharp you can pull on string below the capo</p>
+                <img class="nut" alt="demonstration" src="https://scaling-cod-97777v766q66295jq-8080.app.github.dev/20240405_204222.jpg">
+                <hr>
+                <h3>
+                    You push the string behind the:
+                </h3>
+                <button id="b1">frog</button><button id="b2">bridge</button>
+                <button id="b3">stock</button><button id="b4">nut</button>
+                <p id = "feedback"></p>
+            </div>
+        </div>
+    </body>
+    </html>

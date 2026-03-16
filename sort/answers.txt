@@ -1,0 +1,11 @@
+sort1 uses: Bubble sort.
+
+How do you know?: Performs similarly on random and reversed lists but is much faster on a sorted list and no switches will be made.
+
+sort2 uses: Merge sort.
+
+How do you know?: Has almost the same running time on all three lists and is relatively faster than the other two.
+
+sort3 uses: Selection sort.
+
+How do you know?: performs similarly to bubble sort except on sorted lists.

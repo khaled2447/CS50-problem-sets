@@ -1,0 +1,2 @@
+I would assign different moods a certain value range, which would be calculated by taking the averages of energy, valence, etc. or certain combinations thereof.
+possibly Adding more subjective song qualities to the calculation based off how users describe the song.
