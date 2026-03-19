@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Register
+{% endblock %}
+
+{% block main %}
+    <table class="table">
+    <thead>
+        <tr>
+        <th scope="col">#</th>
+        <th scope="col">symbol</th>
+        <th scope="col">shares</th>
+        <th scope="col">price at purchase</th>
+        <th scope="col">time</th>
+        <th scope="col">type</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for row in data %}
+        <tr>
+        <th scope="row">1</th>
+        <td>{{row["symbol"]}}</td>
+        <td>{{row["shares"]}}</td>
+        <td>{{row["price"] | usd}}</td>
+        <td>{{row["time"]}}</td>
+        <td>{{row["type"]}}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+    </table>
+
+{% endblock %}
